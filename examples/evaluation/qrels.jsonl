@@ -1,0 +1,5 @@
+{"question_id":"synthetic-q1","answerable":true,"relevant_page_ids":["ncert-bio-v1-C11-BIO-CH01-kebo101-P0001","ncert-bio-v1-C11-BIO-CH01-kebo101-P0002"],"evidence_requirement":"all_required","evidence_snippets":["Invented evidence snippet for interface testing only."]}
+{"question_id":"synthetic-q2","answerable":true,"relevant_page_ids":["ncert-bio-v1-C11-BIO-CH01-kebo101-P0002","ncert-bio-v1-C11-BIO-CH01-kebo101-P0003"],"acceptable_alternative_evidence_sets":[["ncert-bio-v1-C11-BIO-CH01-kebo101-P0002"],["ncert-bio-v1-C11-BIO-CH01-kebo101-P0003"]]}
+{"question_id":"synthetic-q3","answerable":true,"relevant_page_ids":["ncert-bio-v1-C11-BIO-CH01-kebo101-P0004"]}
+{"question_id":"synthetic-q4","answerable":true,"relevant_page_ids":["ncert-bio-v1-C11-BIO-CH01-kebo101-P0001"]}
+{"question_id":"synthetic-q5","answerable":false,"relevant_page_ids":[]}
