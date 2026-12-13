@@ -1,11 +1,13 @@
 # Contributing to RAG Under Pressure
 
-Use Git, a GitHub account and basic Python skills. For local development, follow the [Starter Pack tutorial](starter/README.md) with Python **3.12.10** and the dependencies for your task.
+**Starting with [Task 01](docs/issues/task-01.md)?** Follow the [onboarding report guide](submissions/task-01/README.md). You can skip Python setup and the separate implementation repository. Enter `N/A` for the implementation link.
+
+For coding tasks, use Git, a GitHub account and basic Python skills. Follow the [Starter Pack tutorial](starter/README.md) with Python **3.12.10** and the dependencies for your task.
 
 ## Submit your work
 
 1. Fork this repository on GitHub. Read the technical requirements in the published task.
-2. Develop your implementation in your own GitHub repository. Keep the project submission separate from your code.
+2. If the task requires code, develop your implementation in your own GitHub repository. Keep the project submission separate from your code.
 3. Copy the [submission report template](docs/templates/submission-report.md) and follow any task-specific format. Describe your approach, setup, exact run commands, required results, observations and failure cases. Disclose AI tools and how they helped, or write `None`.
 4. On a branch of your fork, add **one UTF-8 Markdown report** at `submissions/task-XX/<college-roll-number>.md`. Commit only your report and push the branch to your fork.
 5. Open a pull request to this project using the [PR template](.github/PULL_REQUEST_TEMPLATE.md). Check the changed files and preview your description before submitting.

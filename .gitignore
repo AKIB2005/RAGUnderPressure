@@ -77,12 +77,10 @@ id_ed25519
 # Local audit reports and maintainer planning
 /*-audit.md
 /docs/roadmap.md
-/docs/issues/
+/docs/issues/*
+!/docs/issues/task-01.md
 /docs/templates/discord-announcement.md
 /.github/ISSUE_TEMPLATE/task.md
-
-# Hold participant instructions until the corresponding announcement
-/submissions/task-01/
 
 # Share only the three participant files for the text-v1 benchmark
 /benchmarks/text/v1/*
