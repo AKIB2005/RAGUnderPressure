@@ -50,7 +50,6 @@ Issue : #<Issue_Number>
 ## Checklist
 
 - [ ] The PR description starts with `Issue : #<actual numeric GitHub issue number>`, with nothing above it.
-- [ ] I commented with my intended approach after the Discord announcement.
 - [ ] My Markdown report is named `submissions/task-XX/<college-roll-number>.md`.
 - [ ] My report includes name, college, roll number, task number, GitHub issue, and implementation repository or justified N/A.
 - [ ] I provided reproduction instructions, honest results or task-specific checks, and an AI-use disclosure.

@@ -5,10 +5,9 @@ This folder holds **one Markdown onboarding report per contributor** for **Task 
 ## Your submission
 
 1. Read the [project overview](../../README.md), [contribution rules](../../CONTRIBUTING.md) and [Task 01 instructions](../../docs/issues/task-01.md).
-2. Wait for the maintainer's Discord announcement, then comment on the issue with your intent and brief approach.
-3. On a branch of your fork, create `submissions/task-01/<college-roll-number>.md`, using your own college roll number as the filename.
-4. Copy the sample below into **your new Markdown file**, fill it in, and open a PR containing only that file. Start the title with `[Task 01]`.
-5. Your PR description, **not this report**, must start with `Issue : #<actual GitHub issue number>` on its first line.
+2. On a branch of your fork, create `submissions/task-01/<college-roll-number>.md`, using your own college roll number as the filename.
+3. Copy the sample below into **your new Markdown file**, fill it in, and open a PR containing only that file. Start the title with `[Task 01]`.
+4. Start the PR description with `Issue : #1` on the very first line.
 
 **Task 01 does not require coding or a separate implementation repository.** Write `N/A — no coding required` wherever appropriate. Use `N/A` for Recall metrics.
 
