@@ -18,13 +18,13 @@ Use the two-digit task number from the published issue. Use your official roll o
 
 Start your PR title with `[Task XX]` followed by a short description. This is the project convention. The automated check verifies this prefix on the **linked issue title** and compares it with your task number.
 
-The **first line of the PR description** must be exactly
+Put the GitHub issue reference on the **first line of the PR description**.
 
 ```text
 Issue : #<actual-issue-number>
 ```
 
-For example, if the GitHub issue number is 37, write `Issue : #37`. Keep the spaces as shown. Use the actual positive issue number without leading zeros. Put nothing above it, including blank lines or comments.
+For issue 37, `Issue : #37`, `Issue: #37` and `Issue:#37` all work. Extra spaces or tabs around the punctuation or at either end of the line are fine. Keep the digits together and omit leading zeros. Put nothing above this line, including blank lines or comments.
 
 | Where | Fields to fill in |
 | --- | --- |

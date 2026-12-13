@@ -11,7 +11,7 @@ from urllib.parse import quote
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 
-ISSUE_LINE = re.compile(r"Issue : #([1-9][0-9]*)")
+ISSUE_LINE = re.compile(r"[ \t]*Issue[ \t]*:[ \t]*#[ \t]*([1-9][0-9]*)[ \t]*")
 TASK_ID = r"(0[1-9]|1[0-5])"
 TASK_NUMBER = re.compile(rf"Task {TASK_ID}")
 ISSUE_TITLE = re.compile(rf"^\[Task {TASK_ID}\](?:\s|$)")
@@ -207,7 +207,7 @@ def check_issue(body, task, api, errors):
         first_line = first_line.removesuffix("\r")
     match = ISSUE_LINE.fullmatch(first_line)
     if not match:
-        errors.append("PR description: start with exactly 'Issue : #<actual positive GitHub issue number>'.")
+        errors.append("PR description: put 'Issue: #<number>' on the first line using the actual positive GitHub issue number.")
         return None
     number = match[1]
     issue = api.issue(number)

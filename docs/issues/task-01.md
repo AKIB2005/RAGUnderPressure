@@ -15,13 +15,13 @@ Anyone can participate without assignment. You need a GitHub account and a short
 
 ## Before submitting
 
-The first line of your PR description must use this format.
+Put the issue reference on the first line of your PR description.
 
 ```text
-Issue : #<actual-issue-number>
+Issue : #1
 ```
 
-Replace the placeholder with the number GitHub shows on the issue. Keep the spaces exactly as shown, with no heading or blank line above it. Use `Task 01` in the task field. In the report, enter the same GitHub issue number with its `#` prefix.
+Spacing is flexible. `Issue: #1` and `Issue:#1` also work. Keep the reference on the first line with no heading or blank line above it. Use `Task 01` in the task field and `#1` in the report's `GitHub Issue` field.
 
 Set **Issue Type** to `Open for All` and **Implementation Repository** to `N/A`. Use `N/A` for run instructions, tests and retrieval metrics. Leave the shared guide unchanged.
 
